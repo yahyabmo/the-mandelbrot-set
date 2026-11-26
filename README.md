@@ -224,3 +224,7 @@ The site runs locally. On every push, `.github/workflows/ci.yml` runs the tests 
 - Perturbation for deep zoom was introduced by K. I. Martin. Rebasing and the bilinear approximation were introduced by Zhuoran on Fractal Forums. The continuous count follows Inigo Quilez's article on smooth iteration.
 - π in seahorse valley was found by Dave Boll in 1991. Lavaurs' diagram and its algorithm are due to Pierre Lavaurs (1986). Tracing external rays by Newton's method follows Tomoki Kawahira's algorithm.
 - The original 2023 script, kept in [`legacy/`](legacy/), rendered this zoom one image at a time with 80-bit arithmetic.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
